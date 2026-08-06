@@ -1,0 +1,26 @@
+[
+  {
+    "id": "cat_weed",
+    "name": "WEED & FLEURS 🌿",
+    "type": "delivery",
+    "display_order": 1
+  },
+  {
+    "id": "cat_hash",
+    "name": "HASH & RÉSINES 🍫",
+    "type": "delivery",
+    "display_order": 2
+  },
+  {
+    "id": "cat_extracts",
+    "name": "CONCENTRÉS 🧪",
+    "type": "delivery",
+    "display_order": 3
+  },
+  {
+    "id": "cat_edibles",
+    "name": "COMESTIBLES 🍬",
+    "type": "delivery",
+    "display_order": 4
+  }
+]

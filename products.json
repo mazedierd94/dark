@@ -1,0 +1,42 @@
+[
+  {
+    "id": "prod_gelato41",
+    "category_id": "cat_weed",
+    "name": "Gelato 41 (Cali Pack)",
+    "description": "Fleurs d'exception Cali Grade A++, têtes denses et arômes intenses sucrés et fruités.",
+    "type": "delivery",
+    "is_in_stock": true,
+    "is_bestseller": true,
+    "is_new": true,
+    "display_order": 1
+  },
+  {
+    "id": "prod_drysift",
+    "category_id": "cat_hash",
+    "name": "Dry Sift 120u",
+    "description": "Résine filtrée à froid 120u, texture crémeuse, goût terreux et puissant.",
+    "type": "delivery",
+    "is_in_stock": true,
+    "is_bestseller": true,
+    "display_order": 2
+  },
+  {
+    "id": "prod_rosin",
+    "category_id": "cat_extracts",
+    "name": "Live Rosin Terps",
+    "description": "Extraction 100% pure sans solvant, profil terpénique exceptionnel.",
+    "type": "delivery",
+    "is_in_stock": true,
+    "is_new": true,
+    "display_order": 3
+  },
+  {
+    "id": "prod_gummies",
+    "category_id": "cat_edibles",
+    "name": "Gummies Infusés 100mg",
+    "description": "Bonbons gélifiés infusés, saveur Tutti Frutti, effet progressif et durable.",
+    "type": "delivery",
+    "is_in_stock": true,
+    "display_order": 4
+  }
+]

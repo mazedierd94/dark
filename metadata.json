@@ -1,0 +1,10 @@
+{
+  "name": "BRO CORP",
+  "description": "Mini-app Telegram & boutique BRO CORP avec suivi des commandes en temps réel et gestion Supabase.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

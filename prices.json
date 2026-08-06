@@ -1,0 +1,38 @@
+[
+  {
+    "id": "pr_1",
+    "product_id": "prod_gelato41",
+    "quantity": "5g",
+    "price": 60
+  },
+  {
+    "id": "pr_2",
+    "product_id": "prod_gelato41",
+    "quantity": "10g",
+    "price": 110
+  },
+  {
+    "id": "pr_3",
+    "product_id": "prod_drysift",
+    "quantity": "5g",
+    "price": 50
+  },
+  {
+    "id": "pr_4",
+    "product_id": "prod_drysift",
+    "quantity": "10g",
+    "price": 90
+  },
+  {
+    "id": "pr_5",
+    "product_id": "prod_rosin",
+    "quantity": "1g",
+    "price": 70
+  },
+  {
+    "id": "pr_6",
+    "product_id": "prod_gummies",
+    "quantity": "1 boîte (10 pcs)",
+    "price": 35
+  }
+]

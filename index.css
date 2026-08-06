@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-bg-dark: #09090B;
+  --color-bg-card: #18181B;
+  --color-accent: var(--accent-color, #10B981);
+  --color-accent-hover: var(--accent-hover-color, #059669);
+  --color-text-muted: #A1A1AA;
+  --color-gold: #F59E0B;
+  --color-border: rgba(255, 255, 255, 0.08);
+}
+
+@layer base {
+  *, ::before, ::after {
+    box-sizing: border-box;
+  }
+
+  body {
+    @apply bg-bg-dark text-white antialiased selection:bg-accent/30;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  /* Prevent auto-zoom on iOS for input fields and textareas & ensure box alignment */
+  input, select, textarea {
+    font-size: 16px !important;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  textarea {
+    word-break: break-word;
+    overflow-wrap: break-word;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.glass {
+  @apply bg-bg-card/85 backdrop-blur-3xl border border-border;
+}
+
+.premium-shadow {
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.5);
+}

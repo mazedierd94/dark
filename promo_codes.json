@@ -1,0 +1,38 @@
+[
+  {
+    "code": "PARRAIN10",
+    "type": "fixed",
+    "value": 10,
+    "minOrder": 0,
+    "active": true,
+    "singleUse": false,
+    "description": "Offre Parrainage Ambassadeur (-10€)"
+  },
+  {
+    "code": "PROMO10",
+    "type": "percentage",
+    "value": 10,
+    "minOrder": 0,
+    "active": true,
+    "singleUse": false,
+    "description": "Réduction 10% Boutique"
+  },
+  {
+    "code": "BIENVENUE5",
+    "type": "fixed",
+    "value": 5,
+    "minOrder": 0,
+    "active": true,
+    "singleUse": false,
+    "description": "Coupon de bienvenue (-5€)"
+  },
+  {
+    "code": "FREESHIP",
+    "type": "fixed",
+    "value": 5,
+    "minOrder": 0,
+    "active": true,
+    "singleUse": false,
+    "description": "Frais de livraison offerts (-5€)"
+  }
+]
